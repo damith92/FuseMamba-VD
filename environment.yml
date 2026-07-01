@@ -1,0 +1,18 @@
+name: fusemamba-vd
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pytorch
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=12.1
+  - pip:
+      - -r requirements.txt
+
+# After creating this environment, install the required VideoMamba Mamba fork:
+#   conda activate fusemamba-vd
+#   bash scripts/install_videomamba_mamba.sh

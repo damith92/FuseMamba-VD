@@ -1,0 +1,24 @@
+# Reference configuration for the DVD clip-level benchmark.
+model: fusemamba_vd_middle
+num_classes: 2
+input_size: 224
+num_frames: 64
+tubelet_size: 1
+sampling_rate: 1
+batch_size: 16
+epochs: 55
+warmup_epochs: 5
+effective_learning_rate: 1.5e-5
+weight_decay: 0.05
+optimizer: AdamW
+optimizer_betas: [0.9, 0.999]
+fc_drop_rate: 0.5
+drop_path: 0.8
+augmentation:
+  color_jitter: 0.4
+  auto_augment: rand-m7-n4-mstd0.5-inc1
+  random_resized_crop_scale: [0.08, 1.0]
+  random_resized_crop_ratio: [0.75, 1.33]
+evaluation:
+  test_num_segment: 4
+  test_num_crop: 3

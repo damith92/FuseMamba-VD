@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.env
+.venv/
+venv/
+
+# Data/checkpoints/outputs
+data/
+pretrained/*.pth
+pretrained/*.pt
+pretrained/*.ckpt
+outputs/
+runs/
+wandb/
+*.log
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# External dependency cloned by scripts/install_videomamba_mamba.sh
+third_party/VideoMamba/

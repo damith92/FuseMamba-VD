@@ -1,0 +1,5 @@
+cff-version: 1.2.0
+title: "FuseMamba-VD: Dual Branch VideoMamba with Gated Class Token Fusion for Violence Detection"
+message: "If you use this code, please cite the FuseMamba-VD paper."
+type: software
+year: 2026

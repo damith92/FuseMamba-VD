@@ -1,0 +1,3 @@
+dataset,top1,f1_violent,f1_non_violent,params_m,flops_g,notes
+Combined (RWF-2000+RLVS+SURV+VioPeru),95.85,95.89,95.81,154.3,1912,Paper Table I
+DVD,74.13,68.97,77.82,154.3,1912,Final top-1 from uploaded log: 74.1301; best val epoch 13 val_acc1 75.2266
